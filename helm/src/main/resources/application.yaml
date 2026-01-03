@@ -1,0 +1,10 @@
+spring:
+  application:
+    port: 8080
+    name: order-service
+application:
+  name: ${APP_NAME:default-app}
+  message: ${WELCOME_MSG:Hello}
+db:
+  user: ${DB_USER:default}
+  password: ${DB_PASSWORD:default}

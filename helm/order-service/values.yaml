@@ -1,0 +1,27 @@
+app:
+  name: order-service
+
+image:
+  repository: order-service
+  tag: "1.0"
+  pullPolicy: IfNotPresent
+
+replicaCount: 3
+
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 8080
+
+config:
+  APP_NAME: order-service
+  WELCOME_MSG: "Hello from Order Service (Helm)- updated new changes for update test"
+
+secret:
+  DB_USERNAME: admin
+  DB_PASSWORD: password123
+
+ingress:
+  enabled: true
+  host: order.local
+  path: /
